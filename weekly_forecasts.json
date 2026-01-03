@@ -1,0 +1,327 @@
+{
+  "forecasts": {
+    "ARM": {
+      "forecast_weekly_return_pct": 0.3304588232734957,
+      "confidence_level": "Very Low",
+      "trade_worthy": false
+    },
+    "NET": {
+      "forecast_weekly_return_pct": 1.4079472729254239,
+      "confidence_level": "Very Low",
+      "trade_worthy": false
+    },
+    "ALNY": {
+      "forecast_weekly_return_pct": 4.487922330045044,
+      "confidence_level": "Very Low",
+      "trade_worthy": false
+    },
+    "FSLR": {
+      "forecast_weekly_return_pct": -4.8274894268592154,
+      "confidence_level": "Very Low",
+      "trade_worthy": false
+    },
+    "WAL": {
+      "forecast_weekly_return_pct": 3.3582996866128867,
+      "confidence_level": "Low",
+      "trade_worthy": false
+    }
+  },
+  "evaluations": {
+    "ARM": {
+      "r2_score": -0.14553020726387378,
+      "rmse": 0.09123503382613048,
+      "mae": 0.0762228607541488,
+      "directional_accuracy": 0.4880952380952381,
+      "information_coefficient": 0.12353533614752062,
+      "hit_rate": 0.6037735849056604,
+      "prediction_sharpe": 0.010530513901225766,
+      "mean_absolute_error_pct": 7.6222860754148805,
+      "rmse_pct": 9.123503382613048,
+      "overall_quality": "Poor",
+      "trade_worthy": false,
+      "confidence_level": "Very Low",
+      "issues": [
+        "R\u00b2 too low: -0.146 < 0.02",
+        "RMSE too high: 0.091 > 0.05",
+        "Directional accuracy too low: 0.488"
+      ],
+      "strengths": []
+    },
+    "NET": {
+      "r2_score": -0.21810330333923478,
+      "rmse": 0.0880503333375823,
+      "mae": 0.0650991867931232,
+      "directional_accuracy": 0.5137614678899083,
+      "information_coefficient": -0.06549503525082224,
+      "hit_rate": 0.65,
+      "prediction_sharpe": -0.005225132696567855,
+      "mean_absolute_error_pct": 6.509918679312319,
+      "rmse_pct": 8.80503333375823,
+      "overall_quality": "Poor",
+      "trade_worthy": false,
+      "confidence_level": "Very Low",
+      "issues": [
+        "R\u00b2 too low: -0.218 < 0.02",
+        "RMSE too high: 0.088 > 0.05",
+        "Directional accuracy too low: 0.514"
+      ],
+      "strengths": []
+    },
+    "ALNY": {
+      "r2_score": -0.30749698028782957,
+      "rmse": 0.08347271565266319,
+      "mae": 0.062118485158428105,
+      "directional_accuracy": 0.5321100917431193,
+      "information_coefficient": 0.10475606405257037,
+      "hit_rate": 0.6727272727272727,
+      "prediction_sharpe": 0.007647216190600876,
+      "mean_absolute_error_pct": 6.21184851584281,
+      "rmse_pct": 8.347271565266318,
+      "overall_quality": "Poor",
+      "trade_worthy": false,
+      "confidence_level": "Very Low",
+      "issues": [
+        "R\u00b2 too low: -0.307 < 0.02",
+        "RMSE too high: 0.083 > 0.05",
+        "Directional accuracy too low: 0.532"
+      ],
+      "strengths": []
+    },
+    "FSLR": {
+      "r2_score": -0.06747167618236016,
+      "rmse": 0.11567400935162593,
+      "mae": 0.08172065386454726,
+      "directional_accuracy": 0.46788990825688076,
+      "information_coefficient": -0.0004919921382456605,
+      "hit_rate": 0.5294117647058824,
+      "prediction_sharpe": -5.508276996449207e-05,
+      "mean_absolute_error_pct": 8.172065386454726,
+      "rmse_pct": 11.567400935162594,
+      "overall_quality": "Poor",
+      "trade_worthy": false,
+      "confidence_level": "Very Low",
+      "issues": [
+        "R\u00b2 too low: -0.067 < 0.02",
+        "RMSE too high: 0.116 > 0.05",
+        "Directional accuracy too low: 0.468"
+      ],
+      "strengths": []
+    },
+    "WAL": {
+      "r2_score": -0.45289191034388065,
+      "rmse": 0.0771958383498276,
+      "mae": 0.05919072785392076,
+      "directional_accuracy": 0.5504587155963303,
+      "information_coefficient": 0.19912597080395766,
+      "hit_rate": 0.5555555555555556,
+      "prediction_sharpe": 0.012752788036210936,
+      "mean_absolute_error_pct": 5.919072785392076,
+      "rmse_pct": 7.71958383498276,
+      "overall_quality": "Fair",
+      "trade_worthy": false,
+      "confidence_level": "Low",
+      "issues": [
+        "R\u00b2 too low: -0.453 < 0.02",
+        "RMSE too high: 0.077 > 0.05"
+      ],
+      "strengths": [
+        "Good directional accuracy: 0.550"
+      ]
+    }
+  },
+  "model_details": {
+    "ARM": {
+      "best_model": "Ridge",
+      "cv_scores": {
+        "Random Forest": {
+          "cv_directional_accuracy": 0.5304347826086956,
+          "cv_std": 0.07194013707820784
+        },
+        "Gradient Boosting": {
+          "cv_directional_accuracy": 0.5072463768115942,
+          "cv_std": 0.10165610386521845
+        },
+        "Ridge": {
+          "cv_directional_accuracy": 0.5478260869565217,
+          "cv_std": 0.10976287668847239
+        },
+        "Linear": {
+          "cv_directional_accuracy": 0.5130434782608695,
+          "cv_std": 0.05070392952039391
+        }
+      },
+      "feature_count": 37,
+      "training_samples": 332,
+      "test_samples": 84
+    },
+    "NET": {
+      "best_model": "Gradient Boosting",
+      "cv_scores": {
+        "Random Forest": {
+          "cv_directional_accuracy": 0.4955555555555556,
+          "cv_std": 0.04586614986788955
+        },
+        "Gradient Boosting": {
+          "cv_directional_accuracy": 0.5155555555555555,
+          "cv_std": 0.057348835113617505
+        },
+        "Ridge": {
+          "cv_directional_accuracy": 0.48888888888888893,
+          "cv_std": 0.06402160129283527
+        },
+        "Linear": {
+          "cv_directional_accuracy": 0.4844444444444445,
+          "cv_std": 0.07844161153210129
+        }
+      },
+      "feature_count": 37,
+      "training_samples": 432,
+      "test_samples": 109
+    },
+    "ALNY": {
+      "best_model": "Linear",
+      "cv_scores": {
+        "Random Forest": {
+          "cv_directional_accuracy": 0.47111111111111115,
+          "cv_std": 0.0893322277432968
+        },
+        "Gradient Boosting": {
+          "cv_directional_accuracy": 0.5155555555555555,
+          "cv_std": 0.09521904571390467
+        },
+        "Ridge": {
+          "cv_directional_accuracy": 0.5311111111111112,
+          "cv_std": 0.07993824777157756
+        },
+        "Linear": {
+          "cv_directional_accuracy": 0.5488888888888889,
+          "cv_std": 0.05286834334831254
+        }
+      },
+      "feature_count": 37,
+      "training_samples": 432,
+      "test_samples": 109
+    },
+    "FSLR": {
+      "best_model": "Random Forest",
+      "cv_scores": {
+        "Random Forest": {
+          "cv_directional_accuracy": 0.5355555555555556,
+          "cv_std": 0.0930684070727641
+        },
+        "Gradient Boosting": {
+          "cv_directional_accuracy": 0.4866666666666667,
+          "cv_std": 0.10408923047671438
+        },
+        "Ridge": {
+          "cv_directional_accuracy": 0.45555555555555555,
+          "cv_std": 0.050674463337739464
+        },
+        "Linear": {
+          "cv_directional_accuracy": 0.5155555555555555,
+          "cv_std": 0.051448164012401
+        }
+      },
+      "feature_count": 37,
+      "training_samples": 432,
+      "test_samples": 109
+    },
+    "WAL": {
+      "best_model": "Ridge",
+      "cv_scores": {
+        "Random Forest": {
+          "cv_directional_accuracy": 0.47333333333333333,
+          "cv_std": 0.052868343348312544
+        },
+        "Gradient Boosting": {
+          "cv_directional_accuracy": 0.4955555555555556,
+          "cv_std": 0.10051718113687681
+        },
+        "Ridge": {
+          "cv_directional_accuracy": 0.52,
+          "cv_std": 0.0895530741315995
+        },
+        "Linear": {
+          "cv_directional_accuracy": 0.5044444444444445,
+          "cv_std": 0.09752492558885195
+        }
+      },
+      "feature_count": 37,
+      "training_samples": 432,
+      "test_samples": 109
+    }
+  },
+  "replacement_recommendations": [
+    {
+      "symbol": "ARM",
+      "reason": "Poor model performance",
+      "issues": [
+        "R\u00b2 too low: -0.146 < 0.02",
+        "RMSE too high: 0.091 > 0.05",
+        "Directional accuracy too low: 0.488"
+      ],
+      "metrics": {
+        "r2": -0.14553020726387378,
+        "rmse": 0.09123503382613048,
+        "directional_accuracy": 0.4880952380952381
+      }
+    },
+    {
+      "symbol": "NET",
+      "reason": "Poor model performance",
+      "issues": [
+        "R\u00b2 too low: -0.218 < 0.02",
+        "RMSE too high: 0.088 > 0.05",
+        "Directional accuracy too low: 0.514"
+      ],
+      "metrics": {
+        "r2": -0.21810330333923478,
+        "rmse": 0.0880503333375823,
+        "directional_accuracy": 0.5137614678899083
+      }
+    },
+    {
+      "symbol": "ALNY",
+      "reason": "Poor model performance",
+      "issues": [
+        "R\u00b2 too low: -0.307 < 0.02",
+        "RMSE too high: 0.083 > 0.05",
+        "Directional accuracy too low: 0.532"
+      ],
+      "metrics": {
+        "r2": -0.30749698028782957,
+        "rmse": 0.08347271565266319,
+        "directional_accuracy": 0.5321100917431193
+      }
+    },
+    {
+      "symbol": "FSLR",
+      "reason": "Poor model performance",
+      "issues": [
+        "R\u00b2 too low: -0.067 < 0.02",
+        "RMSE too high: 0.116 > 0.05",
+        "Directional accuracy too low: 0.468"
+      ],
+      "metrics": {
+        "r2": -0.06747167618236016,
+        "rmse": 0.11567400935162593,
+        "directional_accuracy": 0.46788990825688076
+      }
+    },
+    {
+      "symbol": "WAL",
+      "reason": "Poor model performance",
+      "issues": [
+        "R\u00b2 too low: -0.453 < 0.02",
+        "RMSE too high: 0.077 > 0.05"
+      ],
+      "metrics": {
+        "r2": -0.45289191034388065,
+        "rmse": 0.0771958383498276,
+        "directional_accuracy": 0.5504587155963303
+      }
+    }
+  ],
+  "forecast_date": "2025-08-07T00:03:15.917868",
+  "forecast_horizon": "5 trading days (1 week)"
+}

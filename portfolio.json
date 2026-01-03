@@ -1,0 +1,51 @@
+{
+  "creation_date": "2025-08-05T22:55:07.637825",
+  "total_investment": 100,
+  "strategy": "Balanced growth and stability",
+  "holdings": [
+    {
+      "symbol": "ASML.AS",
+      "sector": "Technology",
+      "rationale": "Leading semiconductor equipment manufacturer with strong growth potential",
+      "weight": 0.2,
+      "allocation_eur": 20.0,
+      "initial_price": 597.1,
+      "initial_price_eur": 597.1,
+      "currency": "EUR",
+      "shares": 0.0335
+    },
+    {
+      "symbol": "NOVO-B.CO",
+      "sector": "Healthcare",
+      "rationale": "Innovative pharmaceutical company focused on diabetes and obesity treatments for growth",
+      "weight": 0.2,
+      "allocation_eur": 20.0,
+      "initial_price": 305.9,
+      "initial_price_eur": 40.953893311321735,
+      "currency": "DKK",
+      "shares": 0.4884
+    },
+    {
+      "symbol": "NESN.SW",
+      "sector": "Consumer Goods",
+      "rationale": "Stable consumer staples provider with reliable dividends and defensive qualities",
+      "weight": 0.2,
+      "allocation_eur": 20.0,
+      "initial_price": 71.98,
+      "initial_price_eur": 76.97540860891343,
+      "currency": "CHF",
+      "shares": 0.2598
+    },
+    {
+      "symbol": "ALV.DE",
+      "sector": "Finance",
+      "rationale": "Global insurance giant offering stability and consistent dividend payouts",
+      "weight": 0.2,
+      "allocation_eur": 20.0,
+      "initial_price": 347.3,
+      "initial_price_eur": 347.3,
+      "currency": "EUR",
+      "shares": 0.0576
+    }
+  ]
+}

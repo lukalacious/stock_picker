@@ -1,0 +1,535 @@
+{
+  "forecasts": {
+    "SMCI": {
+      "forecast_127d_return_pct": -48.573021804872894,
+      "confidence_level": "Low",
+      "trade_worthy": false,
+      "expected_holding_days": 127,
+      "expected_holding_months": 4.2,
+      "target_return_timeline": 127
+    },
+    "CRWD": {
+      "forecast_127d_return_pct": 45.45610438043986,
+      "confidence_level": "Low",
+      "trade_worthy": false,
+      "expected_holding_days": 127,
+      "expected_holding_months": 4.2,
+      "target_return_timeline": 42
+    },
+    "ALNY": {
+      "forecast_127d_return_pct": 5.810659887529862,
+      "confidence_level": "Very Low",
+      "trade_worthy": false,
+      "expected_holding_days": 127,
+      "expected_holding_months": 4.2,
+      "target_return_timeline": 127
+    },
+    "ENPH": {
+      "forecast_127d_return_pct": -28.32915270649248,
+      "confidence_level": "Low",
+      "trade_worthy": false,
+      "expected_holding_days": 127,
+      "expected_holding_months": 4.2,
+      "target_return_timeline": 127
+    },
+    "KKR": {
+      "forecast_127d_return_pct": 31.886843018003702,
+      "confidence_level": "Very Low",
+      "trade_worthy": false,
+      "expected_holding_days": 127,
+      "expected_holding_months": 4.2,
+      "target_return_timeline": 52
+    }
+  },
+  "evaluations": {
+    "SMCI": {
+      "r2_score": -1.7766420132385097,
+      "rmse": 0.7737950965129984,
+      "mae": 0.6288845125318963,
+      "directional_accuracy": 0.5338345864661654,
+      "information_coefficient": -0.10315913033092274,
+      "hit_rate": 0,
+      "prediction_sharpe": -0.04790421195058346,
+      "mean_absolute_error_pct": 62.88845125318963,
+      "rmse_pct": 77.37950965129984,
+      "overall_quality": "Fair",
+      "trade_worthy": false,
+      "confidence_level": "Low",
+      "issues": [
+        "R\u00b2 too low: -1.777 < 0.05",
+        "RMSE too high: 0.774 > 0.15"
+      ],
+      "strengths": [
+        "Good directional accuracy: 0.534"
+      ]
+    },
+    "CRWD": {
+      "r2_score": -2.1133907308111746,
+      "rmse": 0.30338814430949157,
+      "mae": 0.2830375359272345,
+      "directional_accuracy": 1.0,
+      "information_coefficient": -0.0030432857287009205,
+      "hit_rate": 1.0,
+      "prediction_sharpe": -0.0005232684148293591,
+      "mean_absolute_error_pct": 28.303753592723453,
+      "rmse_pct": 30.338814430949157,
+      "overall_quality": "Fair",
+      "trade_worthy": false,
+      "confidence_level": "Low",
+      "issues": [
+        "R\u00b2 too low: -2.113 < 0.05",
+        "RMSE too high: 0.303 > 0.15"
+      ],
+      "strengths": [
+        "Good directional accuracy: 1.000"
+      ]
+    },
+    "ALNY": {
+      "r2_score": -0.5584973511583753,
+      "rmse": 0.23530447240716512,
+      "mae": 0.175130054641153,
+      "directional_accuracy": 0.48872180451127817,
+      "information_coefficient": 0.2453127176417854,
+      "hit_rate": 0.6190476190476191,
+      "prediction_sharpe": 0.04623780523965195,
+      "mean_absolute_error_pct": 17.5130054641153,
+      "rmse_pct": 23.530447240716512,
+      "overall_quality": "Poor",
+      "trade_worthy": false,
+      "confidence_level": "Very Low",
+      "issues": [
+        "R\u00b2 too low: -0.558 < 0.05",
+        "RMSE too high: 0.235 > 0.15",
+        "Directional accuracy too low: 0.489"
+      ],
+      "strengths": []
+    },
+    "ENPH": {
+      "r2_score": -30.938673759809543,
+      "rmse": 0.3597278073627265,
+      "mae": 0.24098984117486386,
+      "directional_accuracy": 0.8721804511278195,
+      "information_coefficient": -0.2201420720716817,
+      "hit_rate": 0.0,
+      "prediction_sharpe": -0.014012596658096333,
+      "mean_absolute_error_pct": 24.098984117486385,
+      "rmse_pct": 35.972780736272654,
+      "overall_quality": "Fair",
+      "trade_worthy": false,
+      "confidence_level": "Low",
+      "issues": [
+        "R\u00b2 too low: -30.939 < 0.05",
+        "RMSE too high: 0.360 > 0.15"
+      ],
+      "strengths": [
+        "Good directional accuracy: 0.872"
+      ]
+    },
+    "KKR": {
+      "r2_score": -6.480387009130536,
+      "rmse": 0.48634770863199844,
+      "mae": 0.44455144867258933,
+      "directional_accuracy": 0.21804511278195488,
+      "information_coefficient": -0.5776349241864398,
+      "hit_rate": 0.21804511278195488,
+      "prediction_sharpe": -0.10271604372999885,
+      "mean_absolute_error_pct": 44.45514486725893,
+      "rmse_pct": 48.63477086319985,
+      "overall_quality": "Poor",
+      "trade_worthy": false,
+      "confidence_level": "Very Low",
+      "issues": [
+        "R\u00b2 too low: -6.480 < 0.05",
+        "RMSE too high: 0.486 > 0.15",
+        "Directional accuracy too low: 0.218"
+      ],
+      "strengths": []
+    }
+  },
+  "holding_periods": {
+    "SMCI": {
+      "optimal_holding_days": 127,
+      "optimal_holding_weeks": 18,
+      "optimal_holding_months": 4.2,
+      "confidence_level": "Low",
+      "horizon_analysis": {
+        "30": {
+          "r2_score": -33.785100605578045,
+          "directional_accuracy": 0.0,
+          "avg_predicted_return": -0.5284138806198354,
+          "days_to_target_return": 30,
+          "confidence": "Low"
+        },
+        "60": {
+          "r2_score": -9.40331856320284,
+          "directional_accuracy": 0.05,
+          "avg_predicted_return": -0.5087539008650722,
+          "days_to_target_return": 60,
+          "confidence": "Low"
+        },
+        "90": {
+          "r2_score": -3.0316155699448375,
+          "directional_accuracy": 0.3333333333333333,
+          "avg_predicted_return": -0.5273503700751182,
+          "days_to_target_return": 90,
+          "confidence": "Low"
+        },
+        "127": {
+          "r2_score": -2.1196395692286534,
+          "directional_accuracy": 0.5118110236220472,
+          "avg_predicted_return": -0.4791127979178993,
+          "days_to_target_return": 127,
+          "confidence": "Low"
+        }
+      },
+      "expected_return": -0.4791127979178993,
+      "target_return_days": 127
+    },
+    "CRWD": {
+      "optimal_holding_days": 127,
+      "optimal_holding_weeks": 18,
+      "optimal_holding_months": 4.2,
+      "confidence_level": "Low",
+      "horizon_analysis": {
+        "30": {
+          "r2_score": -4.376504299676629,
+          "directional_accuracy": 1.0,
+          "avg_predicted_return": 0.5455108039281439,
+          "days_to_target_return": 30,
+          "confidence": "Low"
+        },
+        "60": {
+          "r2_score": -12.416893008683612,
+          "directional_accuracy": 1.0,
+          "avg_predicted_return": 0.5965225423238654,
+          "days_to_target_return": 30,
+          "confidence": "Low"
+        },
+        "90": {
+          "r2_score": -10.988293060950223,
+          "directional_accuracy": 1.0,
+          "avg_predicted_return": 0.5446406746652344,
+          "days_to_target_return": 30,
+          "confidence": "Low"
+        },
+        "127": {
+          "r2_score": -2.3224994581546365,
+          "directional_accuracy": 1.0,
+          "avg_predicted_return": 0.44823591013564223,
+          "days_to_target_return": 42,
+          "confidence": "Low"
+        }
+      },
+      "expected_return": 0.44823591013564223,
+      "target_return_days": 42
+    },
+    "ALNY": {
+      "optimal_holding_days": 127,
+      "optimal_holding_weeks": 18,
+      "optimal_holding_months": 4.2,
+      "confidence_level": "Low",
+      "horizon_analysis": {
+        "30": {
+          "r2_score": -20.729442535509897,
+          "directional_accuracy": 0.06666666666666667,
+          "avg_predicted_return": -0.0733067069697756,
+          "days_to_target_return": 30,
+          "confidence": "Low"
+        },
+        "60": {
+          "r2_score": -6.4840302314944465,
+          "directional_accuracy": 0.25,
+          "avg_predicted_return": -0.04900269038904397,
+          "days_to_target_return": 60,
+          "confidence": "Low"
+        },
+        "90": {
+          "r2_score": -0.866605443261343,
+          "directional_accuracy": 0.4888888888888889,
+          "avg_predicted_return": -0.07565201672800213,
+          "days_to_target_return": 90,
+          "confidence": "Low"
+        },
+        "127": {
+          "r2_score": -0.5290392192915698,
+          "directional_accuracy": 0.5118110236220472,
+          "avg_predicted_return": -0.06193554434108825,
+          "days_to_target_return": 127,
+          "confidence": "Low"
+        }
+      },
+      "expected_return": -0.06193554434108825,
+      "target_return_days": 127
+    },
+    "ENPH": {
+      "optimal_holding_days": 127,
+      "optimal_holding_weeks": 18,
+      "optimal_holding_months": 4.2,
+      "confidence_level": "Low",
+      "horizon_analysis": {
+        "30": {
+          "r2_score": -24.26297197442648,
+          "directional_accuracy": 1.0,
+          "avg_predicted_return": -0.22882261836940537,
+          "days_to_target_return": 30,
+          "confidence": "Low"
+        },
+        "60": {
+          "r2_score": -4.349277333897091,
+          "directional_accuracy": 1.0,
+          "avg_predicted_return": -0.2559281278274263,
+          "days_to_target_return": 60,
+          "confidence": "Low"
+        },
+        "90": {
+          "r2_score": -36.53700525321498,
+          "directional_accuracy": 0.8111111111111111,
+          "avg_predicted_return": -0.12301323776364304,
+          "days_to_target_return": 90,
+          "confidence": "Low"
+        },
+        "127": {
+          "r2_score": -31.093171323477364,
+          "directional_accuracy": 0.8661417322834646,
+          "avg_predicted_return": -0.18944148986253892,
+          "days_to_target_return": 127,
+          "confidence": "Low"
+        }
+      },
+      "expected_return": -0.18944148986253892,
+      "target_return_days": 127
+    },
+    "KKR": {
+      "optimal_holding_days": 127,
+      "optimal_holding_weeks": 18,
+      "optimal_holding_months": 4.2,
+      "confidence_level": "Low",
+      "horizon_analysis": {
+        "30": {
+          "r2_score": -86.60875720312774,
+          "directional_accuracy": 0.1,
+          "avg_predicted_return": 0.3371052804033221,
+          "days_to_target_return": 30,
+          "confidence": "Low"
+        },
+        "60": {
+          "r2_score": -48.28941577150274,
+          "directional_accuracy": 0.05,
+          "avg_predicted_return": 0.38101626884563644,
+          "days_to_target_return": 30,
+          "confidence": "Low"
+        },
+        "90": {
+          "r2_score": -56.72052084954563,
+          "directional_accuracy": 0.03333333333333333,
+          "avg_predicted_return": 0.39175153765707704,
+          "days_to_target_return": 34,
+          "confidence": "Low"
+        },
+        "127": {
+          "r2_score": -9.983240552877112,
+          "directional_accuracy": 0.18110236220472442,
+          "avg_predicted_return": 0.36324016589488806,
+          "days_to_target_return": 52,
+          "confidence": "Low"
+        }
+      },
+      "expected_return": 0.36324016589488806,
+      "target_return_days": 52
+    }
+  },
+  "model_details": {
+    "SMCI": {
+      "best_model": "XGBoost-like",
+      "cv_scores": {
+        "Random Forest": {
+          "cv_r2_score": -9.25248782883727,
+          "cv_std": 14.621070643447286
+        },
+        "Gradient Boosting": {
+          "cv_r2_score": -9.203480882426124,
+          "cv_std": 14.337150406358994
+        },
+        "Ridge": {
+          "cv_r2_score": -67.25501068349404,
+          "cv_std": 72.6743687292062
+        },
+        "XGBoost-like": {
+          "cv_r2_score": -8.886980254467051,
+          "cv_std": 13.900192678202172
+        }
+      },
+      "feature_count": 40,
+      "training_samples": 531,
+      "test_samples": 133
+    },
+    "CRWD": {
+      "best_model": "XGBoost-like",
+      "cv_scores": {
+        "Random Forest": {
+          "cv_r2_score": -13.253456912351712,
+          "cv_std": 8.987898198409818
+        },
+        "Gradient Boosting": {
+          "cv_r2_score": -14.164932419462078,
+          "cv_std": 10.85834522134332
+        },
+        "Ridge": {
+          "cv_r2_score": -44.497646774948784,
+          "cv_std": 31.374666522165082
+        },
+        "XGBoost-like": {
+          "cv_r2_score": -13.024935359469207,
+          "cv_std": 9.482036328661412
+        }
+      },
+      "feature_count": 40,
+      "training_samples": 531,
+      "test_samples": 133
+    },
+    "ALNY": {
+      "best_model": "Random Forest",
+      "cv_scores": {
+        "Random Forest": {
+          "cv_r2_score": -17.19598063507002,
+          "cv_std": 21.760689887547205
+        },
+        "Gradient Boosting": {
+          "cv_r2_score": -17.984872710489416,
+          "cv_std": 21.748425944074363
+        },
+        "Ridge": {
+          "cv_r2_score": -18.265227101368524,
+          "cv_std": 24.331897965495216
+        },
+        "XGBoost-like": {
+          "cv_r2_score": -18.209513584408693,
+          "cv_std": 23.550522217204183
+        }
+      },
+      "feature_count": 40,
+      "training_samples": 531,
+      "test_samples": 133
+    },
+    "ENPH": {
+      "best_model": "Random Forest",
+      "cv_scores": {
+        "Random Forest": {
+          "cv_r2_score": -19.880621715481603,
+          "cv_std": 18.97253237217693
+        },
+        "Gradient Boosting": {
+          "cv_r2_score": -32.10140052891792,
+          "cv_std": 34.993922439235455
+        },
+        "Ridge": {
+          "cv_r2_score": -27.712337959192006,
+          "cv_std": 27.131781771435303
+        },
+        "XGBoost-like": {
+          "cv_r2_score": -33.07966095237603,
+          "cv_std": 38.0343855512995
+        }
+      },
+      "feature_count": 40,
+      "training_samples": 531,
+      "test_samples": 133
+    },
+    "KKR": {
+      "best_model": "Random Forest",
+      "cv_scores": {
+        "Random Forest": {
+          "cv_r2_score": -3.695602393139654,
+          "cv_std": 2.011195876960917
+        },
+        "Gradient Boosting": {
+          "cv_r2_score": -4.284117209568739,
+          "cv_std": 2.6172519431789687
+        },
+        "Ridge": {
+          "cv_r2_score": -5.073471779665242,
+          "cv_std": 1.9703215169031434
+        },
+        "XGBoost-like": {
+          "cv_r2_score": -3.814756375411733,
+          "cv_std": 2.182355817134229
+        }
+      },
+      "feature_count": 40,
+      "training_samples": 531,
+      "test_samples": 133
+    }
+  },
+  "replacement_recommendations": [
+    {
+      "symbol": "SMCI",
+      "reason": "Poor long-term model performance",
+      "issues": [
+        "R\u00b2 too low: -1.777 < 0.05",
+        "RMSE too high: 0.774 > 0.15"
+      ],
+      "metrics": {
+        "r2": -1.7766420132385097,
+        "rmse": 0.7737950965129984,
+        "directional_accuracy": 0.5338345864661654
+      }
+    },
+    {
+      "symbol": "CRWD",
+      "reason": "Poor long-term model performance",
+      "issues": [
+        "R\u00b2 too low: -2.113 < 0.05",
+        "RMSE too high: 0.303 > 0.15"
+      ],
+      "metrics": {
+        "r2": -2.1133907308111746,
+        "rmse": 0.30338814430949157,
+        "directional_accuracy": 1.0
+      }
+    },
+    {
+      "symbol": "ALNY",
+      "reason": "Poor long-term model performance",
+      "issues": [
+        "R\u00b2 too low: -0.558 < 0.05",
+        "RMSE too high: 0.235 > 0.15",
+        "Directional accuracy too low: 0.489"
+      ],
+      "metrics": {
+        "r2": -0.5584973511583753,
+        "rmse": 0.23530447240716512,
+        "directional_accuracy": 0.48872180451127817
+      }
+    },
+    {
+      "symbol": "ENPH",
+      "reason": "Poor long-term model performance",
+      "issues": [
+        "R\u00b2 too low: -30.939 < 0.05",
+        "RMSE too high: 0.360 > 0.15"
+      ],
+      "metrics": {
+        "r2": -30.938673759809543,
+        "rmse": 0.3597278073627265,
+        "directional_accuracy": 0.8721804511278195
+      }
+    },
+    {
+      "symbol": "KKR",
+      "reason": "Poor long-term model performance",
+      "issues": [
+        "R\u00b2 too low: -6.480 < 0.05",
+        "RMSE too high: 0.486 > 0.15",
+        "Directional accuracy too low: 0.218"
+      ],
+      "metrics": {
+        "r2": -6.480387009130536,
+        "rmse": 0.48634770863199844,
+        "directional_accuracy": 0.21804511278195488
+      }
+    }
+  ],
+  "forecast_date": "2025-08-07T00:25:48.350144",
+  "forecast_horizon_days": 127,
+  "target_holding_period": 127
+}
