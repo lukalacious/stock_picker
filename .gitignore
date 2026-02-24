@@ -1,0 +1,17 @@
+# Python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Data - never commit raw financial data
+portfolio_csv/
+
+# Scratch notebooks
+Untitled-*.ipynb
+
+# OS
+.DS_Store
+
+# Environment
+.env
+.env.*
